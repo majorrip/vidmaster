@@ -1,0 +1,7 @@
+.venv/
+tools/
+jobs/work/
+jobs/output/
+__pycache__/
+*.egg-info/
+*.tmp
